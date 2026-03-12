@@ -1,0 +1,62 @@
+.main1{
+      height: 650px;
+      width: 600px;
+      border: 20px solid rgb(4, 147, 204);
+    background-image: url(student\ pic.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-size:20px;
+    text-align: center;
+    padding: 0;
+    
+  
+    
+    }
+.main2 h1{
+  color: rgb(3, 116, 192);
+  font-size: 30px;
+  margin-top: 50px;
+
+
+}
+.main2 h2{
+  font-size:30px;
+  color: rgb(2, 96, 173);
+}
+.main2 h3{
+  color: rgb(173, 28, 28);
+  font-size: 38px;
+  line-height: 10px;
+}
+.main2 h4{
+  color: rgb(243, 228, 15);
+  font-size: 25px;
+  text-decoration-line: underline;
+  text-decoration-color: rgb(41, 188, 247);
+  -moz-text-decoration-line: line-through;
+}
+.main2 h5{
+  font-size: 40px;
+  padding: 0;
+  text-justify: auto;
+  color: rgb(8, 180, 248);
+  font-style: italic;
+  line-height: -30px;
+}
+.main2 h6{
+        font-size: 20px;
+        line-height: 40px;
+        }
+        .d{
+          font-size: 35px;
+          line-height:16px;
+          margin-bottom: 20px;
+        }
+        .main1 image{
+          font-size: 20px;
+        }
+
+  
+  
+
+
